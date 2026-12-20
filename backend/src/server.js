@@ -9,19 +9,18 @@ const mongoose = require('mongoose');
 const complianceRouter = require('./routes/compliance');
 const reviewsRouter = require('./routes/reviews');
 const mediaRouter = require('./routes/media');
+const { isAllowedOrigin } = require('./lib/origins');
 
 const app = express();
 app.set('trust proxy', 1);
 app.disable('x-powered-by');
 
 const PORT = process.env.PORT || 3001;
-const ALLOWED_ORIGIN = process.env.ALLOWED_ORIGIN || '';
 
 const corsOptions = {
   origin(origin, cb) {
-    // Allow non-browser/health checks with no Origin; enforce allowlist for browsers.
     if (!origin) return cb(null, true);
-    if (ALLOWED_ORIGIN && origin === ALLOWED_ORIGIN) return cb(null, true);
+    if (isAllowedOrigin(origin, process.env.ALLOWED_ORIGIN)) return cb(null, true);
     return cb(new Error('CORS_NOT_ALLOWED'));
   },
   methods: ['GET', 'POST', 'OPTIONS'],
