@@ -68,22 +68,34 @@ app.use((err, _req, res, _next) => {
   return res.status(500).json({ ok: false, error: 'Internal server error.' });
 });
 
-function safeMongoError(err) {
-  const reason = err && err.reason;
-  const source = reason || err;
-  let message = source && typeof source.message === 'string' ? source.message : '';
-  message = message
+function redactMongoText(value) {
+  return String(value || '')
     .replace(/mongodb(?:\+srv)?:\/\/[^\s]+/gi, '[REDACTED_MONGODB_URI]')
     .replace(/\b(?:password|pwd)=[^\s&]+/gi, '$1=[REDACTED]')
-    .slice(0, 300);
+    .slice(0, 500);
+}
+
+function safeMongoError(err) {
+  const servers = err && err.reason && err.reason.servers;
+  const serverErrors = [];
+  if (servers && typeof servers.values === 'function') {
+    for (const server of servers.values()) {
+      if (server && server.error) {
+        serverErrors.push({
+          name: server.error.name,
+          code: server.error.code,
+          codeName: server.error.codeName,
+          message: redactMongoText(server.error.message)
+        });
+      }
+    }
+  }
   return {
     name: err && err.name,
+    message: redactMongoText(err && err.message),
     code: err && err.code,
     codeName: err && err.codeName,
-    reasonName: reason && reason.name,
-    reasonCode: reason && reason.code,
-    reasonCodeName: reason && reason.codeName,
-    reasonMessage: message
+    serverErrors
   };
 }
 
