@@ -19,6 +19,11 @@ test('allows custom origins from a comma-separated allowlist', () => {
   assert.equal(isAllowedOrigin('https://securify.example.com', configured), true);
 });
 
+test('allows the Securify production custom domains', () => {
+  assert.equal(isAllowedOrigin('https://thesecurify.com', ''), true);
+  assert.equal(isAllowedOrigin('https://www.thesecurify.com', ''), true);
+});
+
 test('rejects origins that are not allowlisted', () => {
   assert.equal(isAllowedOrigin('https://not-securify.example.com', 'https://securify.example.com'), false);
 });

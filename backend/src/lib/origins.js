@@ -2,7 +2,9 @@ const DEFAULT_ALLOWED_ORIGINS = [
   'https://the-securify.vercel.app',
   'https://the-securify-securify3.vercel.app',
   'https://the-securify-d8q4cuhi7-securify3.vercel.app',
-  'https://the-securify-ia46m5mve-securify3.vercel.app'
+  'https://the-securify-ia46m5mve-securify3.vercel.app',
+  'https://thesecurify.com',
+  'https://www.thesecurify.com'
 ];
 
 function isAllowedOrigin(origin, configured) {
