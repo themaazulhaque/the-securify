@@ -68,6 +68,25 @@ app.use((err, _req, res, _next) => {
   return res.status(500).json({ ok: false, error: 'Internal server error.' });
 });
 
+function safeMongoError(err) {
+  const reason = err && err.reason;
+  const source = reason || err;
+  let message = source && typeof source.message === 'string' ? source.message : '';
+  message = message
+    .replace(/mongodb(?:\+srv)?:\/\/[^\s]+/gi, '[REDACTED_MONGODB_URI]')
+    .replace(/\b(?:password|pwd)=[^\s&]+/gi, '$1=[REDACTED]')
+    .slice(0, 300);
+  return {
+    name: err && err.name,
+    code: err && err.code,
+    codeName: err && err.codeName,
+    reasonName: reason && reason.name,
+    reasonCode: reason && reason.code,
+    reasonCodeName: reason && reason.codeName,
+    reasonMessage: message
+  };
+}
+
 async function start() {
   const mongoUri = process.env.MONGODB_URI;
   if (!mongoUri) {
@@ -78,7 +97,7 @@ async function start() {
     await mongoose.connect(mongoUri, { serverSelectionTimeoutMS: 10000 });
     console.log('MongoDB connected.');
   } catch (err) {
-    console.error('MongoDB connection failed.');
+    console.error('MongoDB connection failed.', safeMongoError(err));
     process.exit(1);
   }
 
