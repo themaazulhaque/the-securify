@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 720" role="img" aria-label="Exploded SBOM layer map with component and license metadata">
+  <defs>
+    <linearGradient id="sbomGlow" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#142C42"/>
+      <stop offset="1" stop-color="#08121F"/>
+    </linearGradient>
+    <linearGradient id="sbomPanel" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#1B3A55" stop-opacity=".88"/>
+      <stop offset="1" stop-color="#101D2B" stop-opacity=".88"/>
+    </linearGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M32 0H0V32" fill="none" stroke="#7FE0D2" stroke-opacity=".08"/>
+    </pattern>
+  </defs>
+  <rect width="960" height="720" rx="4" fill="url(#sbomGlow)"/>
+  <rect x="24" y="24" width="912" height="672" rx="2" fill="url(#grid)" stroke="#7FE0D2" stroke-opacity=".16"/>
+  <g font-family="IBM Plex Mono, Consolas, monospace" font-size="11" letter-spacing="1.6">
+    <text x="56" y="66" fill="#7FE0D2">THE SECURIFY / SBOM SYSTEM</text>
+    <text x="748" y="66" fill="#8FA7B8">ILLUSTRATIVE</text>
+    <text x="56" y="666" fill="#8FA7B8">SAMPLE METADATA — NOT CLIENT DATA</text>
+  </g>
+  <g transform="translate(72 118)">
+    <path d="M0 0H816" stroke="#7FE0D2" stroke-opacity=".24"/>
+    <path d="M0 104H816" stroke="#7FE0D2" stroke-opacity=".16"/>
+    <path d="M0 208H816" stroke="#7FE0D2" stroke-opacity=".16"/>
+    <path d="M0 312H816" stroke="#7FE0D2" stroke-opacity=".16"/>
+    <path d="M0 416H816" stroke="#7FE0D2" stroke-opacity=".24"/>
+  </g>
+  <g transform="translate(96 158)">
+    <rect width="176" height="64" rx="2" fill="url(#sbomPanel)" stroke="#7FE0D2" stroke-opacity=".38"/>
+    <text x="18" y="24" font-family="IBM Plex Mono, Consolas, monospace" font-size="10" fill="#7FE0D2" letter-spacing="1">SOURCE</text>
+    <text x="18" y="46" font-family="Sora, Arial, sans-serif" font-size="16" fill="#F2F5F7">Application code</text>
+    <rect x="232" width="176" height="64" rx="2" fill="url(#sbomPanel)" stroke="#7FE0D2" stroke-opacity=".38"/>
+    <text x="250" y="24" font-family="IBM Plex Mono, Consolas, monospace" font-size="10" fill="#7FE0D2" letter-spacing="1">PACKAGES</text>
+    <text x="250" y="46" font-family="Sora, Arial, sans-serif" font-size="16" fill="#F2F5F7">Direct + transitive</text>
+    <rect x="464" width="176" height="64" rx="2" fill="url(#sbomPanel)" stroke="#7FE0D2" stroke-opacity=".38"/>
+    <text x="482" y="24" font-family="IBM Plex Mono, Consolas, monospace" font-size="10" fill="#7FE0D2" letter-spacing="1">BUILD</text>
+    <text x="482" y="46" font-family="Sora, Arial, sans-serif" font-size="16" fill="#F2F5F7">Container layers</text>
+    <rect x="696" width="144" height="64" rx="2" fill="#00B5A0" fill-opacity=".16" stroke="#00B5A0"/>
+    <text x="714" y="24" font-family="IBM Plex Mono, Consolas, monospace" font-size="10" fill="#7FE0D2" letter-spacing="1">OUTPUT</text>
+    <text x="714" y="46" font-family="Sora, Arial, sans-serif" font-size="16" fill="#F2F5F7">SBOM</text>
+    <g fill="none" stroke="#00B5A0" stroke-width="1.4">
+      <path d="M176 32 C202 32 208 32 232 32"/>
+      <path d="M408 32 C434 32 440 32 464 32"/>
+      <path d="M640 32 C666 32 672 32 696 32"/>
+    </g>
+    <g fill="#00B5A0">
+      <circle cx="204" cy="32" r="3"/><circle cx="436" cy="32" r="3"/><circle cx="668" cy="32" r="3"/>
+    </g>
+  </g>
+  <g transform="translate(96 286)">
+    <rect width="744" height="280" rx="2" fill="#0A1828" stroke="#7FE0D2" stroke-opacity=".2"/>
+    <g font-family="IBM Plex Mono, Consolas, monospace" font-size="11" fill="#8FA7B8" letter-spacing="1">
+      <text x="24" y="34">COMPONENT</text><text x="258" y="34">LICENSE</text><text x="414" y="34">STATE</text><text x="568" y="34">EVIDENCE</text>
+    </g>
+    <g stroke="#7FE0D2" stroke-opacity=".12">
+      <path d="M24 48H720"/><path d="M24 92H720"/><path d="M24 136H720"/><path d="M24 180H720"/><path d="M24 224H720"/>
+    </g>
+    <g font-family="IBM Plex Mono, Consolas, monospace" font-size="12" fill="#D7E0E6">
+      <text x="24" y="76">sample-ui-core</text><text x="258" y="76">MIT</text><text x="414" y="76" fill="#7FE0D2">CLEAR</text><text x="568" y="76">NOTICE</text>
+      <text x="24" y="120">policy-engine</text><text x="258" y="120">Apache-2.0</text><text x="414" y="120" fill="#7FE0D2">CLEAR</text><text x="568" y="120">NOTICE</text>
+      <text x="24" y="164">runtime-adapter</text><text x="258" y="164">LGPL-2.1</text><text x="414" y="164" fill="#F2C14E">REVIEW</text><text x="568" y="164">OBLIGATION</text>
+      <text x="24" y="208">report-exporter</text><text x="258" y="208">BSD-3-Clause</text><text x="414" y="208" fill="#7FE0D2">CLEAR</text><text x="568" y="208">ATTRIBUTION</text>
+      <text x="24" y="252">integration-sdk</text><text x="258" y="252">GPL-3.0</text><text x="414" y="252" fill="#F2C14E">REVIEW</text><text x="568" y="252">DISTRIBUTION</text>
+    </g>
+    <g fill="#00B5A0">
+      <circle cx="690" cy="72" r="3"/><circle cx="690" cy="116" r="3"/><circle cx="690" cy="160" r="3"/><circle cx="690" cy="204" r="3"/><circle cx="690" cy="248" r="3"/>
+    </g>
+  </g>
+  <g transform="translate(604 606)">
+    <rect width="236" height="52" rx="2" fill="#00B5A0" fill-opacity=".12" stroke="#00B5A0"/>
+    <text x="18" y="22" font-family="IBM Plex Mono, Consolas, monospace" font-size="10" fill="#7FE0D2" letter-spacing="1.4">FORMATS</text>
+    <text x="18" y="40" font-family="Sora, Arial, sans-serif" font-size="14" fill="#F2F5F7">SPDX · CycloneDX</text>
+  </g>
+</svg>

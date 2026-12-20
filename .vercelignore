@@ -1,0 +1,9 @@
+.codex/
+.impeccable/
+docs/
+DESIGN.md
+PRODUCT.md
+founder.png
+founderframe.png
+*.log
+*.ps1

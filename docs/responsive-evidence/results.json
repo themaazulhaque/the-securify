@@ -1,0 +1,59 @@
+{
+  "chromium": {
+    "version": "160.0.8195.19",
+    "layouts": 58,
+    "issues": [],
+    "checks": [
+      "both routes, same-site links, anchors and local asset responses",
+      "every primary link at desktop and mobile, direct hashes, active state, and history",
+      "index 320x568 navigation, FAQ and contact validation",
+      "index 720x300 navigation, FAQ and contact validation",
+      "services 390x844 navigation, FAQ and contact validation",
+      "review dialog, invalid submission and focus restoration",
+      "dock pointer drag, reload and orientation resize",
+      "corrupt upload rejected, photo preview, consent, local pending submission and public privacy",
+      "real map configuration, exact address links, accessible lazy iframe and responsive sizing",
+      "hero animation, reveal on scroll and reduced motion",
+      "review dialog remains usable after a short visual viewport resize",
+      "touch drag without triggering contact action",
+      "mobile touch menu and contact tap"
+    ]
+  },
+  "firefox": {
+    "version": "162.0",
+    "layouts": 58,
+    "issues": [],
+    "checks": [
+      "both routes, same-site links, anchors and local asset responses",
+      "every primary link at desktop and mobile, direct hashes, active state, and history",
+      "index 320x568 navigation, FAQ and contact validation",
+      "index 720x300 navigation, FAQ and contact validation",
+      "services 390x844 navigation, FAQ and contact validation",
+      "review dialog, invalid submission and focus restoration",
+      "dock pointer drag, reload and orientation resize",
+      "corrupt upload rejected, photo preview, consent, local pending submission and public privacy",
+      "real map configuration, exact address links, accessible lazy iframe and responsive sizing",
+      "hero animation, reveal on scroll and reduced motion",
+      "review dialog remains usable after a short visual viewport resize"
+    ]
+  },
+  "webkit": {
+    "version": "27.2",
+    "layouts": 58,
+    "issues": [],
+    "checks": [
+      "both routes, same-site links, anchors and local asset responses",
+      "every primary link at desktop and mobile, direct hashes, active state, and history",
+      "index 320x568 navigation, FAQ and contact validation",
+      "index 720x300 navigation, FAQ and contact validation",
+      "services 390x844 navigation, FAQ and contact validation",
+      "review dialog, invalid submission and focus restoration",
+      "dock pointer drag, reload and orientation resize",
+      "corrupt upload rejected, photo preview, consent, local pending submission and public privacy",
+      "real map configuration, exact address links, accessible lazy iframe and responsive sizing",
+      "hero animation, reveal on scroll and reduced motion",
+      "review dialog remains usable after a short visual viewport resize",
+      "mobile touch menu and contact tap"
+    ]
+  }
+}

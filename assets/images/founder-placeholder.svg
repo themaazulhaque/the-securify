@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 620" role="img" aria-label="Typographic placeholder for founder Nida Hasnain; no portrait is depicted">
+  <defs>
+    <linearGradient id="founderBg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#142C42"/>
+      <stop offset="1" stop-color="#08121F"/>
+    </linearGradient>
+    <pattern id="founderGrid" width="28" height="28" patternUnits="userSpaceOnUse">
+      <path d="M28 0H0V28" fill="none" stroke="#7FE0D2" stroke-opacity=".08"/>
+    </pattern>
+  </defs>
+  <rect width="520" height="620" fill="url(#founderBg)"/>
+  <rect x="24" y="24" width="472" height="572" fill="url(#founderGrid)" stroke="#7FE0D2" stroke-opacity=".2"/>
+  <g fill="none" stroke="#7FE0D2" stroke-opacity=".28">
+    <circle cx="260" cy="268" r="136"/><circle cx="260" cy="268" r="104"/><circle cx="260" cy="268" r="72"/>
+    <path d="M124 268H396"/><path d="M260 132V404"/>
+  </g>
+  <text x="260" y="290" text-anchor="middle" font-family="Sora, Arial, sans-serif" font-size="104" font-weight="600" fill="#F2F5F7" letter-spacing="-4">NH</text>
+  <g font-family="IBM Plex Mono, Consolas, monospace" font-size="11" letter-spacing="1.8" fill="#7FE0D2">
+    <text x="56" y="62">THE SECURIFY</text><text x="348" y="62">FOUNDER</text>
+  </g>
+  <g font-family="Sora, Arial, sans-serif" fill="#F2F5F7">
+    <text x="56" y="504" font-size="22">Nida Hasnain</text>
+    <text x="56" y="532" font-size="13" fill="#AFC2CE">Founder, The Securify</text>
+  </g>
+  <path d="M56 558H464" stroke="#7FE0D2" stroke-opacity=".28"/>
+  <text x="56" y="580" font-family="IBM Plex Mono, Consolas, monospace" font-size="10" fill="#8FA7B8" letter-spacing="1.2">PROFILE PLACEHOLDER · NO PORTRAIT SUPPLIED</text>
+</svg>

@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 620" role="img" aria-label="Two-service routing diagram for license compliance and SBOM management">
+  <defs>
+    <linearGradient id="topoBg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#F2F5F7"/>
+      <stop offset="1" stop-color="#FFFFFF"/>
+    </linearGradient>
+  </defs>
+  <rect width="900" height="620" rx="4" fill="url(#topoBg)"/>
+  <rect x="24" y="24" width="852" height="572" rx="2" fill="none" stroke="#D7E0E6"/>
+  <g stroke="#D7E0E6">
+    <path d="M72 120H828"/><path d="M72 500H828"/><path d="M450 120V500"/>
+  </g>
+  <g font-family="IBM Plex Mono, Consolas, monospace" font-size="11" letter-spacing="1.6" fill="#536575">
+    <text x="56" y="62">THE SECURIFY / SERVICE ROUTING</text>
+    <text x="724" y="62">SCOPE MAP</text>
+  </g>
+  <g transform="translate(350 88)">
+    <rect width="200" height="64" rx="2" fill="#08121F"/>
+    <text x="24" y="25" font-family="IBM Plex Mono, Consolas, monospace" font-size="10" fill="#7FE0D2" letter-spacing="1.4">ENTRY</text>
+    <text x="24" y="45" font-family="Sora, Arial, sans-serif" font-size="15" fill="#F2F5F7">Your product</text>
+  </g>
+  <g transform="translate(88 248)">
+    <rect width="292" height="196" rx="2" fill="#FFFFFF" stroke="#D7E0E6"/>
+    <text x="24" y="32" font-family="IBM Plex Mono, Consolas, monospace" font-size="10" fill="#00B5A0" letter-spacing="1.4">BRANCH 01</text>
+    <text x="24" y="64" font-family="Sora, Arial, sans-serif" font-size="21" fill="#101D2B">License compliance</text>
+    <g font-family="IBM Plex Mono, Consolas, monospace" font-size="11" fill="#536575">
+      <text x="24" y="102">INVENTORY</text><text x="24" y="130">CLASSIFICATION</text><text x="24" y="158">OBLIGATIONS</text>
+    </g>
+    <g fill="#00B5A0"><circle cx="268" cy="98" r="3"/><circle cx="268" cy="126" r="3"/><circle cx="268" cy="154" r="3"/></g>
+  </g>
+  <g transform="translate(520 248)">
+    <rect width="292" height="196" rx="2" fill="#FFFFFF" stroke="#D7E0E6"/>
+    <text x="24" y="32" font-family="IBM Plex Mono, Consolas, monospace" font-size="10" fill="#00B5A0" letter-spacing="1.4">BRANCH 02</text>
+    <text x="24" y="64" font-family="Sora, Arial, sans-serif" font-size="21" fill="#101D2B">SBOM management</text>
+    <g font-family="IBM Plex Mono, Consolas, monospace" font-size="11" fill="#536575">
+      <text x="24" y="102">GENERATION</text><text x="24" y="130">VALIDATION</text><text x="24" y="158">GOVERNANCE</text>
+    </g>
+    <g fill="#00B5A0"><circle cx="268" cy="98" r="3"/><circle cx="268" cy="126" r="3"/><circle cx="268" cy="154" r="3"/></g>
+  </g>
+  <g fill="none" stroke="#00B5A0" stroke-width="1.5">
+    <path d="M390 152 C300 170 234 206 234 248"/>
+    <path d="M510 152 C600 170 666 206 666 248"/>
+    <path d="M234 444 C234 474 360 474 390 498"/>
+    <path d="M666 444 C666 474 540 474 510 498"/>
+  </g>
+  <g transform="translate(350 498)">
+    <rect width="200" height="64" rx="2" fill="#142C42"/>
+    <text x="24" y="25" font-family="IBM Plex Mono, Consolas, monospace" font-size="10" fill="#7FE0D2" letter-spacing="1.4">OUTPUT</text>
+    <text x="24" y="45" font-family="Sora, Arial, sans-serif" font-size="15" fill="#F2F5F7">Defensible evidence</text>
+  </g>
+  <g transform="translate(88 558)">
+    <text font-family="IBM Plex Mono, Consolas, monospace" font-size="10" fill="#536575" letter-spacing="1">ENGINEERING · LEGAL · PROCUREMENT · LEADERSHIP</text>
+  </g>
+</svg>
